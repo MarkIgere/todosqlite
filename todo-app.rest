@@ -1,0 +1,35 @@
+
+###
+GET http://localhost:3000
+### register a new user POST /auth/register
+POST http://localhost:3000/auth/register
+Content-Type: application/json
+
+{
+    "username": "mark@gmail.com",
+    "password": "1234556789"
+}
+
+###login a user POST /auth/login
+
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+    "username": "",
+    "password": ""
+}
+
+###fetch all todos for a user GET /todos
+GET http://localhost:3000/todos
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzU1NzgxOTYxLCJleHAiOjE3NTU3ODU1NjF9.ZPzaI7S_lc1xt9QUse4dSr6e9k_Rk0-14IV5tHBSOn4
+
+
+### create a new todo POST /todos
+POST http://localhost:3000/todos
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzU1NzgxOTYxLCJleHAiOjE3NTU3ODU1NjF9.ZPzaI7S_lc1xt9QUse4dSr6e9k_Rk0-14IV5tHBSOn4
+Content-Type: application/json
+
+{
+    "task": "Learn Node.js"
+}
